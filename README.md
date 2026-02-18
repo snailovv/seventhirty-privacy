@@ -1,5 +1,5 @@
 # seventhirty-privacy
-Privacy rules
+Privacy policy
 
 
 # Privacy Policy – SevenThirty
